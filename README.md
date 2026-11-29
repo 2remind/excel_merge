@@ -5,7 +5,7 @@
 여러 개의 엑셀 파일을 **하나의 엑셀 파일로 합쳐 주는** Windows용 프로그램입니다.
 복잡한 설정 없이, 파일을 창 위로 끌어다 놓고 **취합 실행하기** 버튼만 누르면 됩니다.
 
-> 현재 버전: **1.0.0**
+> 현재 버전: **1.0.1**
 
 ![엑셀 취합 자동화 실행 화면](images/screenshot.png)
 
@@ -79,7 +79,7 @@
 
 ```
 pip install customtkinter openpyxl pywin32 tkinterdnd2
-python excel_merge_v1.0.0.py
+python excel_merge_v1.0.1.py
 ```
 
 ---

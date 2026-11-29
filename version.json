@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download_url": "https://github.com/2remind/excel_merge/releases/latest",
-  "notes": "최초 배포"
+  "notes": "- GitHub 계정 이름 변경에 따른 다운로드 주소 갱신, 화면 문구 띄어쓰기 수정"
 }

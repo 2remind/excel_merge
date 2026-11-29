@@ -2,7 +2,7 @@
 """
 엑셀 취합 자동화
 설치:  pip install customtkinter openpyxl pywin32 tkinterdnd2
-실행:  python excel_merge_v1.0.0.py
+실행:  python excel_merge_v1.0.1.py
 """
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
