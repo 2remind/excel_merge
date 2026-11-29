@@ -1,0 +1,7 @@
+customtkinter
+tkinterdnd2
+openpyxl
+pywin32
+
+# 배포용
+pyinstaller
