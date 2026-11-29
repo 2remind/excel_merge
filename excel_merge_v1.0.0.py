@@ -2,7 +2,7 @@
 """
 엑셀 취합 자동화
 설치:  pip install customtkinter openpyxl pywin32 tkinterdnd2
-실행:  python excel_consolidator.py
+실행:  python excel_merge_v1.0.0.py
 """
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
@@ -124,7 +124,7 @@ class ExcelConsolidatorApp:
         self.title_row.insert(0, "1")
         self.title_row.grid(row=1, column=1, sticky=tk.W, padx=(0, 5), pady=(8, 0))
 
-        ctk.CTkLabel(opt_frame, text="※ 목록의 첫번째 엑셀은 전부 취합하지만 이후 엑셀은 해당 행 다음부터만 취합합니다.",
+        ctk.CTkLabel(opt_frame, text="※ 목록의 첫 번째 엑셀은 전부 취합하지만 이후 엑셀은 해당 행 다음부터만 취합합니다.",
                      font=ctk.CTkFont(size=11), text_color=TEXT_SUB, justify="left").grid(
             row=2, column=0, columnspan=4, sticky=tk.W, padx=15, pady=(2, 6))
 
@@ -758,7 +758,7 @@ class ExcelConsolidatorApp:
                         start_c = state['start_c']
                         row_mapping = {}
 
-                        # ① 제목행: 목록의 첫번째 엑셀에서만 한 번 가져옴
+                        # ① 제목행: 목록의 첫 번째 엑셀에서만 한 번 가져옴
                         if self.use_header.get() and not state['header_written']:
                             for r_idx in range(1, title_limit + 1):
                                 row_mapping[r_idx] = current_row

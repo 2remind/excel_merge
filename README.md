@@ -79,7 +79,7 @@
 
 ```
 pip install customtkinter openpyxl pywin32 tkinterdnd2
-python excel_consolidator.py
+python excel_merge_v1.0.0.py
 ```
 
 ---
