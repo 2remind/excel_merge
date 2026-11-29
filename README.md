@@ -73,17 +73,6 @@
 
 ---
 
-## 🛠️ 소스코드로 실행하기 (선택)
-
-파이썬이 설치되어 있다면 아래 순서로 직접 실행할 수도 있습니다.
-
-```
-pip install customtkinter openpyxl pywin32 tkinterdnd2
-python excel_merge_v1.0.1.py
-```
-
----
-
 ## 📝 버전 이력
 
 전체 버전 이력은 **[history.md](docs/history.md)** 에서 확인하실 수 있습니다.
