@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-엑셀 취합 자동화
+엑셀 취합 도우미
 """
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
@@ -39,7 +39,7 @@ class ModernDnD(ctk.CTk, TkinterDnD.DnDWrapper):
 class ExcelConsolidatorApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("엑셀 취합 자동화")
+        self.root.title("엑셀 취합 도우미")
         self.root.geometry("1180x820")
         self.root.minsize(1000, 720)
 
@@ -94,7 +94,7 @@ class ExcelConsolidatorApp:
         self.status = ctk.CTkLabel(bar, text="준비됨", text_color=TEXT_SUB, anchor="w")
         self.status.pack(side="left", padx=16)
 
-        ctk.CTkLabel(main, text="엑셀 취합", anchor="w",
+        ctk.CTkLabel(main, text="엑셀 취합 도우미", anchor="w",
                      font=ctk.CTkFont(size=22, weight="bold")).pack(fill="x", padx=28, pady=(24, 0))
         ctk.CTkLabel(main, text="여러 엑셀 파일을 목록에 담고 순서를 정해 하나의 엑셀 파일로 합칩니다. "
                                 "파일을 창 위로 끌어다 놓아도 추가됩니다.",
