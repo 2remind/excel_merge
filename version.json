@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "2.0.0",
   "download_url": "https://github.com/2remind/excel_merge/releases/latest",
-  "notes": "- 프로그램 이름을 '엑셀 취합 도우미'로 변경"
+  "notes": "- 취합 속도 대폭 향상(약 15배), 취합 중에도 창이 멈추지 않음\n- 수식은 계산된 값으로, 원본 파일명은 항상 같은 열에 기재\n- 원본 폴더에 복구본을 남기지 않고 읽기 전용 속성도 바꾸지 않음\n- 새 버전 알림 추가"
 }
